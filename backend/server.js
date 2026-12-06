@@ -17,11 +17,9 @@ connectCloudinary()
 app.use(express.json())
 const allowedOrigins = [
   "http://localhost:5173",
-  "https://prescripto-theta-pied.vercel.app",
-  "https://prescripto-ysdw.vercel.app",
+  "http://localhost:5174",
   "https://prescript-a12b.vercel.app",
-  "https://prescript-s9d5.vercel.app",
-  "http://localhost:5174"
+  "https://prescript-s9d5.vercel.app"
 ];
 
 app.use(cors({
