@@ -19,6 +19,8 @@ const allowedOrigins = [
   "http://localhost:5173",
   "https://prescripto-theta-pied.vercel.app",
   "https://prescripto-ysdw.vercel.app",
+  "https://prescript-a12b.vercel.app",
+  "https://prescript-s9d5.vercel.app",
   "http://localhost:5174"
 ];
 
